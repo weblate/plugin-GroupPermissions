@@ -1,5 +1,12 @@
 {
     "GroupPermissions": {
+        "AddUserToGroup": "Új tag hozzáadása ehhez a csoporthoz",
+        "AddUserToGroupButton": "Tag hozzáadása",
+        "CreateNewGroup": "Új csoport létrehozása",
+        "CreateNewGroupButton": "Csoport létrehozása",
+        "DeleteGroup": "A csoport törlése",
+        "DeleteGroupButton": "Csoport törlése",
+        "DeleteGroupConfirm": "Biztosan törölni kívánja a(z) '%s' csoportot?",
         "Pattern": "Egyezési minta",
         "RemoveFromGroup": "törlés",
         "ScheduledReport": "Jelentés",
