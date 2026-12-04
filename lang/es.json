@@ -61,6 +61,7 @@
         "ExceptionSegmentNotFound": "El segmento %s no existe o no tiene permiso para compartirlo. Solo puede compartir los segmentos que haya creado usted.",
         "ExceptionUserAlreadyInGroup": "El usuario ya está en grupo",
         "ExistingSiteGroups": "Grupos de sitios web existentes: %s",
+        "ExternalGroup": "Grupo externo (nombre o DN)",
         "GiveAccess": "Dar a este grupo acceso a un sitio web",
         "GiveAccessButton": "Dar acceso",
         "Group": "Grupo",
