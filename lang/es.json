@@ -98,6 +98,7 @@
         "MenuGroupPermissions": "Permisos del grupo",
         "NoAutoAccessRules": "Este grupo no obtiene acceso a los nuevos sitios web de forma automática.",
         "NoCopyableReports": "No hay informes por correo electrónico que copiar.",
+        "NoExternalGroups": "Todavía no hay grupos externos vinculados a este grupo.",
         "NoGroups": "Todavía no hay grupos. Cree un grupo para gestionar el acceso de varios usuarios a la vez.",
         "NoGroupsFound": "Ningún grupo coincide con su búsqueda.",
         "NoMembers": "Este grupo aún no tiene miembros.",
