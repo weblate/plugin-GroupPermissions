@@ -125,6 +125,7 @@
         "RolesOfGroupsFor": "Roles de los grupos para '%s'",
         "ScheduledReport": "Informe",
         "ScheduledReports": "Informes programados",
+        "ScheduledReportsDescription": "Copie un informe por correo electrónico a los miembros de este grupo: cada miembro con acceso al sitio web del informe obtiene su propia copia, que puede modificar, enviar o eliminar como sus propios informes. Las copias se envían únicamente a cada miembro (\"Enviarme una copia\"); los demás destinatarios del informe no se copian. Los cambios posteriores del informe no se aplican a las copias.",
         "SearchGroups": "Buscar grupos",
         "Segment": "Segmento",
         "SegmentShared": "El segmento '%1$s' ahora se comparte con el grupo '%2$s'.",
