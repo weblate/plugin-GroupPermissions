@@ -74,6 +74,7 @@
         "GroupNameHelp": "Por ejemplo, el nombre de un equipo o departamento.",
         "GroupPermissions": "Permisos del grupo",
         "GroupRenamed": "El nombre del grupo se ha cambiado a '%s'.",
+        "GroupSyncHelpNames": "Introduzca el nombre del grupo tal como lo envía el proveedor de identidad (p. ej., el valor de la declaración de grupos o del atributo SAML), o el nombre distinguido de un grupo LDAP. Los nombres no distinguen mayúsculas de minúsculas. Un nombre simple, como Matomo Admins, también coincide con los grupos LDAP cuyo primer valor sea ese (p. ej., CN=Matomo Admins,OU=Groups,DC=example,DC=com); un DN solo coincide con ese DN exacto.",
         "Groups": "Grupos",
         "IncludedInGroupRole": "Se incluye en el rol del grupo",
         "InviteUser": "Invitar a un nuevo usuario a grupos",
