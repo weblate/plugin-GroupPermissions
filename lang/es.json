@@ -114,6 +114,8 @@
         "RemoveAutoAccessRuleConfirm": "¿Está seguro de que desea eliminar la regla '%s'? Se conserva el acceso que ya había otorgado.",
         "RemoveCapability": "Quitar facultad",
         "RemoveCapabilityConfirm": "¿Está seguro de que desea quitar la facultad '%1$s' al grupo '%2$s' para '%3$s'?",
+        "RemoveExternalGroup": "Eliminar vinculación",
+        "RemoveExternalGroupConfirm": "¿Está seguro de que desea eliminar la vinculación del grupo externo '%1$s' al grupo '%2$s'? Los miembros añadidos por la sincronización conservan su pertenencia hasta la próxima sincronización.",
         "RemoveFromGroup": "Quitar",
         "RemoveFromGroupConfirm": "¿Está seguro de que desea eliminar al usuario '%1$s' del grupo '%2$s'?",
         "RenameGroup": "Cambiar el nombre de este grupo",
