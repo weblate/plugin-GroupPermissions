@@ -32,7 +32,7 @@
         "DeleteGroupConfirm": "¿Está seguro de que desea eliminar el grupo '%s'?",
         "DeleteGroupDescription": "Al eliminar un grupo, se elimina el acceso que sus miembros obtenían a través de él. Los propios usuarios no se eliminan.",
         "DescriptionAccessTab": "Decida qué grupos tienen acceso a sus sitios web. También puede otorgar acceso a todos los sitios web a la vez eligiendo \"Aplicar a todos los sitios web\" en el selector de sitios web.",
-        "DescriptionGroupsTab": "Aquí puedes echar un vistazo a los miembros de cada grupo. Los superusuarios pueden editar los grupos.",
+        "DescriptionGroupsTab": "Cree grupos, añada usuarios a ellos y dé a los grupos acceso a sitios web. Cada miembro obtiene el acceso de todos sus grupos (prevalece el rol más alto).",
         "EditGroup": "Modificar el grupo '%s'",
         "ExceptionAnonymousNotAllowed": "El usuario anónimo no se puede añadir a un grupo.",
         "ExceptionEmptyExternalGroup": "Introduzca el nombre o DN de un grupo externo.",
