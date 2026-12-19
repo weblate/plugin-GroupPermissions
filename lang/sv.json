@@ -32,7 +32,7 @@
         "DeleteGroupConfirm": "Är du säker på att du vill radera gruppen '%s'?",
         "DeleteGroupDescription": "Om du raderar en grupp tas den åtkomst bort som medlemmarna fått genom gruppen. Själva användarna raderas inte.",
         "DescriptionAccessTab": "Bestäm vilka grupper som har åtkomst till dina webbplatser. Du kan också ge åtkomst till alla webbplatserna på en gång genom att välja \"Lägg till på alla webbplatser\" i webbplatsväljaren.",
-        "DescriptionGroupsTab": "Här kan du se medlemmarna i respektive grupp. Superanvändare kan redigera grupper.",
+        "DescriptionGroupsTab": "Skapa grupper, lägg till användare i dem och ge grupperna åtkomst till webbplatser. Varje medlem får åtkomsten från alla sina grupper (den högsta rollen gäller).",
         "EditGroup": "Redigera gruppen '%s'",
         "ExceptionAnonymousNotAllowed": "Den anonyma användaren kan inte läggas till i en grupp.",
         "ExceptionEmptyExternalGroup": "Ange namnet eller DN för en extern grupp.",
